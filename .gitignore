@@ -1,0 +1,15 @@
+# AWS credentials
+.aws/
+credentials
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
